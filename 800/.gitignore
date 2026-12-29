@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Debugging files
+*.dSYM/
+
+# Compiled C++ executables
+/build/
+/bin/
